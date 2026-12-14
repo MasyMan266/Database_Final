@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\greek\\Desktop\\Coding\u0026School\\Visual Databases Class 8-26\\Database_Final\\",
+  "WorkspaceRootPath": "C:\\Users\\greek\\Desktop\\Coding_School\\Visual Databases Class 8-26\\Database_Final\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5A8E82E4-349A-4F7D-67F8-83EB5B8AFCA7}|SQL Server Scripts1\\SQL Server Scripts1.ssmssqlproj|C:\\Users\\greek\\Desktop\\Coding\u0026School\\Visual Databases Class 8-26\\Database_Final\\SQL Server Scripts1\\Employee by name with their associated client address.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "AbsoluteMoniker": "D:0:0:{5A8E82E4-349A-4F7D-67F8-83EB5B8AFCA7}|SQL Server Scripts1\\SQL Server Scripts1.ssmssqlproj|C:\\Users\\greek\\Desktop\\Coding_School\\Visual Databases Class 8-26\\Database_Final\\SQL Server Scripts1\\Employee by name with their associated client address.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
       "RelativeMoniker": "D:0:0:{5A8E82E4-349A-4F7D-67F8-83EB5B8AFCA7}|SQL Server Scripts1\\SQL Server Scripts1.ssmssqlproj|solutionrelative:SQL Server Scripts1\\Employee by name with their associated client address.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
     }
   ],
@@ -14,18 +14,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 222,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Employee by name with their associated client address.sql - localhost.Business-Database-Project (MASYSPC\\greek (55))",
-              "DocumentMoniker": "C:\\Users\\greek\\Desktop\\Coding\u0026School\\Visual Databases Class 8-26\\Database_Final\\SQL Server Scripts1\\Employee by name with their associated client address.sql",
+              "Title": "Employee by name with their associated client address.sql - localhost.Business-Database-Project (MASYSPC\\greek (56))",
+              "DocumentMoniker": "C:\\Users\\greek\\Desktop\\Coding_School\\Visual Databases Class 8-26\\Database_Final\\SQL Server Scripts1\\Employee by name with their associated client address.sql",
               "RelativeDocumentMoniker": "SQL Server Scripts1\\Employee by name with their associated client address.sql",
-              "ToolTip": "Employee by name with their associated client address.sql - localhost.Business-Database-Project (MASYSPC\\greek (55))",
+              "ToolTip": "Employee by name with their associated client address.sql - localhost.Business-Database-Project (MASYSPC\\greek (56))",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-14T21:53:41.856Z",
-              "EditorCaption": " - localhost.Business-Database-Project (MASYSPC\\greek (55))",
+              "WhenOpened": "2026-12-14T22:15:24.19Z",
+              "EditorCaption": " - localhost.Business-Database-Project (MASYSPC\\greek (56))",
               "OwnerCaption": "%2"
             }
           ]

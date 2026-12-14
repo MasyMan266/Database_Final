@@ -37,6 +37,12 @@
           <AssociatedConnUserName />
           <FullPath>Screenshot 2026-12-14 152548.png</FullPath>
         </FileNode>
+        <FileNode Name="Screenshot 2026-12-14 161531.png">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>Screenshot 2026-12-14 161531.png</FullPath>
+        </FileNode>
       </Items>
     </LogicalFolder>
   </Items>
